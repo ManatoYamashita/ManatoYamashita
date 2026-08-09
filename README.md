@@ -1,6 +1,6 @@
 # Manato Yamashita
 
-**Frontend Engineer / Web Designer** — Tokyo, Japan
+**Frontend Engineer / Web Designer** — Tokyo, Japan<br>
 東京都市大学 情報系｜事業会社でエンジニア、個人事業で Web 制作・デザイン
 
 [Portfolio](https://yamashitamana.to) ・
