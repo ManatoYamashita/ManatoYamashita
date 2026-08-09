@@ -33,8 +33,8 @@ mail[at]yamashitamana.to
 | --- | --- | --- |
 | [fw-line-meo](https://github.com/ManatoYamashita/fw-line-meo) | 飲食店の MEO 施策を管理する LINE 連携アプリ。TypeScript に加え Go と PostgreSQL 関数を併用 | TypeScript, Go, PostgreSQL |
 | [fw-sales](https://github.com/ManatoYamashita/fw-sales) | 飲食店向け Web 集客の営業管理システム | Next.js, TypeScript, Supabase, Gemini API |
-| [ui-eval-ai](https://github.com/ManatoYamashita/ui-eval-ai) | デザインを AI が評価する Web アプリ | Next.js, TypeScript, Supabase / PostgreSQL, Gemini API |
 | [tcu-setagayafes97-web](https://github.com/ManatoYamashita/tcu-setagayafes97-web) | 東京都市大学 第97回世田谷祭の公式サイト。来場者約3,000名を想定 | Next.js 16, TypeScript, microCMS |
+| [converter-webp-webm](https://github.com/ManatoYamashita/converter-webp-webm) | 画像を WebP、動画を WebM へ一括変換する Web ツール。Docker で実行環境を固定 | Next.js 16, React 19, sharp, Docker |
 | [yamashitamanato](https://github.com/ManatoYamashita/yamashitamanato) | 3D 表現を用いた個人ポートフォリオ | Vue 3, TypeScript, Vite, Three.js |
 | [digicon-chan-ai](https://github.com/ManatoYamashita/digicon-chan-ai) | 学内団体のイメージキャラクターと対話できるチャットボット | Next.js, TypeScript, Gemini API, GSAP |
 
