@@ -1,7 +1,7 @@
 # Manato Yamashita
 
-**Frontend Engineer / Web Designer** — Tokyo, Japan<br>
-東京都市大学 情報系｜事業会社でエンジニア、個人事業で Web 制作・デザイン
+**Engineer / Web Design, Frontend** — Tokyo, Japan <br>
+東京都市大学 情報システム学科｜AI事業会社でエンジニア、個人事業で SaaS開発とWeb制作・デザイン
 
 [Portfolio](https://yamashitamana.to) ・
 [LinkedIn](https://www.linkedin.com/in/yamashitamanato/) ・
@@ -16,8 +16,11 @@ mail[at]yamashitamana.to
 - **Frontend（主戦場）** — Vue 3 / Nuxt, React / Next.js, TypeScript。設計・実装から運用まで
 - **Design** — Figma での UI 設計、Illustrator / Premiere Pro でのグラフィック・映像
 - **Backend / Infra** — Python, Go, PostgreSQL / MySQL, Docker, AWS
+- **AI** - Claude, Codexなど
 
 ## Selected Work
+
+本業の開発を除く、個人事業もしくは趣味の開発
 
 | Project | Overview | Stack |
 | --- | --- | --- |
@@ -31,7 +34,7 @@ mail[at]yamashitamana.to
 ## Currently
 
 - 東京都市大学 第97回世田谷祭（2026/10/31–11/01）公式サイトを開発中
-- 飲食店向け Web 集客の業務システムを開発（Next.js / TypeScript）
+- 飲食店向け Web 集客の業務システムを開発（Next.js / TypeScript / Google Cloud）
 
 ## Research
 
