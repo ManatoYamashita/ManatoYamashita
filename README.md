@@ -47,3 +47,21 @@ mail[at]yamashitamana.to
 
 卒業研究として、DNP の文章レイアウトシステムを参考にした Web アプリケーションを制作。
 → [text-layout](https://github.com/ManatoYamashita/text-layout) ／ ORCID [0009-0009-2839-6979](https://orcid.org/0009-0009-2839-6979)
+
+## GitHub Stats
+
+<!--
+  自前ホスティングした github-readme-stats を参照しています。
+  インスタンス: https://github.com/ManatoYamashita/github-readme-stats
+  参照先はプロジェクトの本番ドメインを使用してください。
+  デプロイごとに変化するハッシュ付き URL を書くと、再デプロイで画像が壊れます。
+  閲覧者のカラースキームに応じて picture 要素で画像を出し分けます。
+-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-yamashitamanato.vercel.app/api/top-langs/?username=ManatoYamashita&layout=compact&count_private=true&theme=tokyonight">
+  <img alt="よく使用している言語の割合" height="150px" src="https://github-readme-stats-yamashitamanato.vercel.app/api/top-langs/?username=ManatoYamashita&layout=compact&count_private=true">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-yamashitamanato.vercel.app/api?username=ManatoYamashita&count_private=true&show_icons=true&theme=tokyonight">
+  <img alt="GitHub の活動統計" height="150px" src="https://github-readme-stats-yamashitamanato.vercel.app/api?username=ManatoYamashita&count_private=true&show_icons=true">
+</picture>
