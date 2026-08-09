@@ -1,6 +1,6 @@
 # Manato Yamashita
 
-**Engineer / Web Design, Frontend** — Tokyo, Japan <br>
+**Software Engineer** — Tokyo, Japan <br>
 東京都市大学 情報システム学科｜AI事業会社でエンジニア、個人事業で SaaS開発とWeb制作・デザイン
 
 [Portfolio](https://yamashitamana.to) ・
@@ -13,10 +13,17 @@ mail[at]yamashitamana.to
 
 ## What I do
 
-- **Frontend（主戦場）** — Vue 3 / Nuxt, React / Next.js, TypeScript。設計・実装から運用まで
-- **Design** — Figma での UI 設計、Illustrator / Premiere Pro でのグラフィック・映像
-- **Backend / Infra** — Python, Go, PostgreSQL / MySQL, Docker, AWS
-- **AI** - Claude, Codexなど
+要件定義 → UI 設計 → API 実装 → インフラ構築 → 運用まで、プロダクトを一気通貫で担当します。
+その中で最も深く、速く書けるのがフロントエンドです。
+
+| 領域 | 内容 | 習熟度 |
+| --- | --- | --- |
+| **Frontend** | Vue 3 / Nuxt, React / Next.js, TypeScript。コンポーネント設計、状態管理、描画パフォーマンス | ◎ 主戦場 |
+| **Backend / API** | Python, Go, Node.js。REST API 設計、ヘッドレス CMS 連携 | ○ 実務 |
+| **Data / DB** | PostgreSQL, MySQL。スキーマ設計、クエリ最適化 | ○ 実務 |
+| **Infra / CI** | Google Cloud, AWS, Docker, Vercel。GitHub Actions によるビルド・デプロイ自動化 | ○ 実務 |
+| **AI** | Claude / Codex を用いた開発、Gemini 等の LLM をプロダクトへ組み込み | ○ 実務 |
+| **Design** | Figma での UI 設計、Illustrator / Premiere Pro でのグラフィック・映像 | ○ 実務 |
 
 ## Selected Work
 
@@ -40,18 +47,3 @@ mail[at]yamashitamana.to
 
 卒業研究として、DNP の文章レイアウトシステムを参考にした Web アプリケーションを制作。
 → [text-layout](https://github.com/ManatoYamashita/text-layout) ／ ORCID [0009-0009-2839-6979](https://orcid.org/0009-0009-2839-6979)
-
-<details>
-<summary>GitHub Stats</summary>
-
-<!-- 閲覧者のカラースキームに応じて画像を出し分けます -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ManatoYamashita&layout=compact&count_private=true&theme=tokyonight">
-  <img alt="よく使用している言語の割合" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManatoYamashita&layout=compact&count_private=true">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ManatoYamashita&count_private=true&show_icons=true&theme=tokyonight">
-  <img alt="GitHub の活動統計" height="150px" src="https://github-readme-stats.vercel.app/api?username=ManatoYamashita&count_private=true&show_icons=true">
-</picture>
-
-</details>
