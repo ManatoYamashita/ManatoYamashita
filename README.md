@@ -20,23 +20,23 @@ mail[at]yamashitamana.to
 | --- | --- | --- |
 | **Frontend** | Vue 3 / Nuxt, React / Next.js, TypeScript。コンポーネント設計、状態管理、描画パフォーマンス | ◎ 主戦場 |
 | **Backend / API** | Python, Go, Node.js。REST API 設計、ヘッドレス CMS 連携 | ○ 実務 |
-| **Data / DB** | PostgreSQL, MySQL。スキーマ設計、クエリ最適化 | ○ 実務 |
+| **Data / DB** | PostgreSQL, MySQL, Supabase。スキーマ設計、クエリ最適化 | ○ 実務 |
 | **Infra / CI** | Google Cloud, AWS, Docker, Vercel。GitHub Actions によるビルド・デプロイ自動化 | ○ 実務 |
 | **AI** | Claude / Codex を用いた開発、Gemini 等の LLM をプロダクトへ組み込み | ○ 実務 |
 | **Design** | Figma での UI 設計、Illustrator / Premiere Pro でのグラフィック・映像 | ○ 実務 |
 
 ## Selected Work
 
-本業の開発を除く、個人事業もしくは趣味の開発
+本業の開発は含みません。技術構成の幅が伝わるものを抜粋しています。
 
 | Project | Overview | Stack |
 | --- | --- | --- |
+| [fw-line-meo](https://github.com/ManatoYamashita/fw-line-meo) | 飲食店の MEO 施策を管理する LINE 連携アプリ。TypeScript に加え Go と PostgreSQL 関数を併用 | TypeScript, Go, PostgreSQL |
+| [fw-sales](https://github.com/ManatoYamashita/fw-sales) | 飲食店向け Web 集客の営業管理システム | Next.js, TypeScript, Supabase, Gemini API |
+| [ui-eval-ai](https://github.com/ManatoYamashita/ui-eval-ai) | デザインを AI が評価する Web アプリ | Next.js, TypeScript, Supabase / PostgreSQL, Gemini API |
 | [tcu-setagayafes97-web](https://github.com/ManatoYamashita/tcu-setagayafes97-web) | 東京都市大学 第97回世田谷祭の公式サイト。来場者約3,000名を想定 | Next.js 16, TypeScript, microCMS |
 | [yamashitamanato](https://github.com/ManatoYamashita/yamashitamanato) | 3D 表現を用いた個人ポートフォリオ | Vue 3, TypeScript, Vite, Three.js |
-| [digicon-chan-ai](https://github.com/ManatoYamashita/digicon-chan-ai) | 学内団体のイメージキャラクターと対話できるチャットボット | Next.js, Gemini API |
-| [pldl-web](https://github.com/ManatoYamashita/pldl-web) | 群馬県みどり市の NPO 法人 PLDL「放課後こどもラボ」公式サイト | Next.js, TypeScript |
-| [tcu-animation](https://github.com/ManatoYamashita/tcu-animation) | 学内アニメーション制作団体の公式サイト。MDX によるブログ機能つき | Astro, MDX |
-| [win2](https://github.com/ManatoYamashita/win2) | アフィリエイトブログの運用基盤 | Next.js, microCMS |
+| [digicon-chan-ai](https://github.com/ManatoYamashita/digicon-chan-ai) | 学内団体のイメージキャラクターと対話できるチャットボット | Next.js, TypeScript, Gemini API, GSAP |
 
 ## Currently
 
